@@ -1,0 +1,6 @@
+{
+  "name": "Table Split & Rotate",
+  "description": "Split n1..n10 T/B lists into 10 parts and perform simultaneous single-step rotation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
